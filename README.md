@@ -1,0 +1,1 @@
+# kuaishou-bestseller-rank-monitor-assets
